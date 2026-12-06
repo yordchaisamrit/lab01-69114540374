@@ -1,0 +1,8 @@
+pwd
+ls
+cd ..
+mkdir practice
+git status
+git add .
+git commit -m "submit lab 1"
+git push
