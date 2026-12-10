@@ -18,7 +18,7 @@ def is_pass(score):
 
 
 def average(scores):
-    return round(sum(scores) / len(scores), 2)
+    return round(sum(scores) / len(scores), 2) if scores else 0
 
 
 if __name__ == "__main__":
