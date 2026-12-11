@@ -1,25 +1,23 @@
 # TextKit Lab 4
 
-TextKit เป็นโปรแกรมตัวอย่างสำหรับจัดการข้อความในวิชา First-year Project โค้ดประมวลผลข้อความอยู่ใน `app/textkit.py`; Lab 4 ตั้งค่าแอปผ่าน environment variables และไฟล์ `.env`.
+TextKit เป็นโปรแกรมจัดการข้อความสำหรับวิชา First-year Project ใน Lab 4 เราตั้งค่าแอปผ่าน environment variables และเก็บค่าประจำเครื่องไว้ในไฟล์ `.env`
 
-## การติดตั้ง / Installation
+## การติดตั้ง
 
-ต้องมี Python 3.12 ขึ้นไปและ `uv` จากโฟลเดอร์รากของ repo สร้าง virtual environment และติดตั้ง dependencies:
+ต้องมี Python 3.12 ขึ้นไปและ `uv` เปิด terminal ที่โฟลเดอร์รากของ repository แล้วรัน:
 
 ```powershell
 uv venv --python 3.12
 uv pip install -r requirements.txt
 ```
 
-## การตั้งค่า / Configuration
+## การตั้งค่า
 
-คัดลอก `.env.example` เป็น `.env` แล้วกำหนด `APP_NAME`, `API_KEY`, `MAX_WORDS` และ `STUDENT_ID` ให้ตรงกับเครื่องนี้ ใช้เฉพาะ demo key ที่ให้มากับ ZIP ทางการของ Lab 4 และอย่าใส่ key ของบริการจริง ไฟล์ `.env` ถูก ignore และไม่ควร commit; `.env.example` ใช้บอกชื่อค่าที่ต้องตั้งโดยไม่มีความลับ
+คัดลอก `.env.example` เป็น `.env` แล้วกำหนด `APP_NAME`, `API_KEY`, `MAX_WORDS` และ `STUDENT_ID` ให้ตรงกับเครื่องนี้ ใช้เฉพาะ demo key จาก ZIP ทางการของ Lab 4 ห้ามใช้ key ของบริการจริงหรือ commit ไฟล์ `.env`
 
-`app/config.py` โหลด `.env` ด้วย `load_dotenv()` และอ่านค่าผ่าน `os.getenv()` โดยแปลง `MAX_WORDS` เป็นจำนวนเต็ม
+## การรัน
 
-## การใช้งาน / Usage
-
-รันจากโฟลเดอร์รากของ repo:
+รันคำสั่งจากโฟลเดอร์รากของ repository:
 
 ```powershell
 uv run --no-project python main.py
@@ -27,8 +25,6 @@ uv run --no-project pytest -q
 uv run --no-project python scripts/env_report.py
 ```
 
-`env_report.py` สร้าง `env_report.txt` โดยรายงานสถานะว่าตั้ง key แล้วหรือไม่ แต่ไม่แสดงค่า key
-
-## ผู้จัดทำ / Author
+## ผู้จัดทำ
 
 Yordchai Samrit — รหัสนักศึกษา 69114540374
